@@ -1,4 +1,4 @@
-
+// class two .swift
 import UIKit
 
 //firstRun
@@ -14,7 +14,7 @@ class FeaturedAppsController: UICollectionViewController {
 
 }
 
-
+// Class one.swift
 import UIKit
 
 @UIApplicationMain
