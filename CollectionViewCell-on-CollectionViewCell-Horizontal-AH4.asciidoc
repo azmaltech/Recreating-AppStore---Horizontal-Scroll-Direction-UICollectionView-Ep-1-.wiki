@@ -63,9 +63,7 @@ class FeaturedAppsController: UICollectionViewController, UICollectionViewDelega
   
   func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize {
   
-    // this line is not same with teacher
-    // return CGSizeMake(view.frame.width, 150)
-    return  CGSize(width: 370, height: 150)
+    return  CGSize(width: view.frame.width, height: 230)
     
   }
   
@@ -130,7 +128,7 @@ class CategoryCell: UICollectionViewCell, UICollectionViewDataSource, UICollecti
   
   func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize {
     
-    return  CGSize(width: 100, height: 100)
+    return  CGSize(width: 150, height: frame.height)
     
     // this line of teacher
   // return CGSizeMake(150, frame.height)
@@ -152,4 +150,3 @@ class AppCell: UICollectionViewCell{
     backgroundColor = UIColor.cyan
   }
 }
-
